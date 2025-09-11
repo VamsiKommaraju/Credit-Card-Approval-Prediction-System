@@ -136,7 +136,7 @@ Key queries:
 ## 🛠 How to Use  
 ### Installation  
 ```bash
-git clone https://github.com/ridhed/Credit-Card-Approval-Prediction.git
+git clone https://github.com/VamsiKommaraju/Credit-Card-Approval-Prediction.git
 pip install -r requirements.txt
 ```
 
